@@ -6,7 +6,7 @@
 }
 
 body {
-  background: linear-gradient(to bottom, #ffd66b 50%, #5f97f6 50%);
+  background: linear-gradient(to bottom, #d3f3ee 50%, #7fb7be 50%);
   min-height: 100vh;
   display: flex;
   justify-content: flex-start;
@@ -112,11 +112,11 @@ body {
 }
 
 .action .edit-but{
-  background-color: #5f97f6;
+  background-color: #0d6efd;
 }
 
 .action .delete-but{
-  background-color: #f04a4a;
+  background-color: #dc3545;
 }
 
 .rigth-text{
